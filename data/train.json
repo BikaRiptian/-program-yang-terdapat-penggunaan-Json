@@ -1,0 +1,6 @@
+[
+  { "text": "Makanannya enak dan pelayanannya cepat", "label": "positive" },
+  { "text": "Rasanya buruk dan sangat mengecewakan", "label": "negative" },
+  { "text": "Harga murah dan kualitas bagus", "label": "positive" },
+  { "text": "Makanan dingin dan tidak segar", "label": "negative" }
+]
